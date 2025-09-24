@@ -1,9 +1,9 @@
 {
-  "name": "OVL-MD-V2",
+  "name": "MSELA-CHUI-XMD",
   "description": "Bot WhatsApp Multi-Device basé sur Baileys",
-  "keywords": ["Ainz", "OVL-MD-V2", "Whatsapp", "Baileys", "Muti-device"],
+  "keywords": ["mselachui01", "MSELA-CHUI-XMD", "Whatsapp", "Baileys", "Muti-device"],
   "logo": "https://files.catbox.moe/lojrxz.jpg",
-  "repository": "https://github.com/Ainz-devs/OVL-MD-V2",
+  "repository": "https://github.com/mselachui01/MSELA-CHUI-XMD",
   "success_url": "/",
   "stack": "container",
   "env": {
@@ -14,12 +14,12 @@
     },
     "NOM_OWNER": {
       "description": "Nom de l'Owner du bot",
-      "value": "Ainz",
+      "value": "Mselachui01",
       "required": false
     },
     "NUMERO_OWNER": {
       "description": "Numéro WhatsApp de l'Owner (au format international)",
-      "value": "226xxxxxxxx",
+      "value": "255xxxxxxxx",
       "required": true
     },
     "MODE": {
@@ -34,12 +34,12 @@
     },
     "STICKER_PACK_NAME": {
       "description": "Nom du pack de stickers",
-      "value": "ᴏᴠʟ-ᴍᴅ-ᴠ𝟸",
+      "value": "MSELA-CHUI-XMD",
       "required": false
     },
     "STICKER_AUTHOR_NAME": {
       "description": "Auteur du sticker",
-      "value": "ᴀɪɴᴢ🔅✨",
+      "value": "MSELA-CHUI-XMD",
       "required": false
     }
   },
