@@ -8,37 +8,37 @@
   "stack": "container",
   "env": {
     "PREFIXE": {
-      "description": "Préfixe utilisé pour les commandes du bot",
+      "description": "Prefix used for bot commands",
       "value": ".",
       "required": false
     },
     "NOM_OWNER": {
-      "description": "Nom de l'Owner du bot",
+      "description": "Bot Owner Name",
       "value": "Mselachui01",
       "required": false
     },
     "NUMERO_OWNER": {
-      "description": "Numéro WhatsApp de l'Owner (au format international)",
+      "description": "Owner's WhatsApp number (in international format",
       "value": "255xxxxxxxx",
       "required": true
     },
     "MODE": {
-      "description": "Mode de fonctionnement du bot (public ou private)",
+      "description": "Bot operating mode (public or private)",
       "value": "public",
       "required": false
     },
     "SESSION_ID": {
-      "description": "Identifiant de session",
+      "description": "Session ID",
       "value": "",
       "required": true
     },
     "STICKER_PACK_NAME": {
-      "description": "Nom du pack de stickers",
+      "description": "Sticker pack name",
       "value": "MSELA-CHUI-XMD",
       "required": false
     },
     "STICKER_AUTHOR_NAME": {
-      "description": "Auteur du sticker",
+      "description": "Sticker author",
       "value": "MSELA-CHUI-XMD",
       "required": false
     }
