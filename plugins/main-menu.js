@@ -346,7 +346,7 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: config.MENU_IMAGE_URL || 'https://files.catbox.moe/8cb9h0.jpg' },
+                image: { url: config.MENU_IMAGE_URL || 'https://i.ibb.co/1J4Td7wF/RD-0a5b4c8e6997.jpg' },
                 caption: dec,
                 contextInfo: {
                     mentionedJid: [m.sender],
