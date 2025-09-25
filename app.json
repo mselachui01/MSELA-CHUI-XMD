@@ -2,7 +2,7 @@
   "name": "MSELA-CHUI-XMD",
   "description": "Bot WhatsApp Multi-Device basé sur Baileys",
   "keywords": ["mselachui01", "MSELA-CHUI-XMD", "Whatsapp", "Baileys", "Muti-device"],
-  "logo": "https://files.catbox.moe/lojrxz.jpg",
+  "logo": "https://i.ibb.co/1J4Td7wF/RD-0a5b4c8e6997.jpg",
   "repository": "https://github.com/mselachui01/MSELA-CHUI-XMD",
   "success_url": "/",
   "stack": "container",
@@ -14,7 +14,7 @@
     },
     "NOM_OWNER": {
       "description": "Bot Owner Name",
-      "value": "Mselachui01",
+      "value": "𝚳𝐒𝚵𝐋𝚫𝐂𝚮𝐔𝚰01",
       "required": false
     },
     "NUMERO_OWNER": {
@@ -34,12 +34,12 @@
     },
     "STICKER_PACK_NAME": {
       "description": "Sticker pack name",
-      "value": "MSELA-CHUI-XMD",
+      "value": "𝚳𝐒𝚵𝐋𝚫-𝐂𝚮𝐔𝚰-𝚾𝚳𝐃",
       "required": false
     },
     "STICKER_AUTHOR_NAME": {
       "description": "Sticker author",
-      "value": "MSELA-CHUI-XMD",
+      "value": "𝚳𝐒𝚵𝐋𝚫-𝐂𝚮𝐔𝚰-𝚾𝚳𝐃",
       "required": false
     }
   },
