@@ -1,6 +1,6 @@
-name: DARKZONE-MD
+name: MSELA-CHUI-XMD
 services:
-  - name: DARKZONE-MD-service
+  - name: MSELA-CHUI-XMD-service
     type: web
     ports:
       - 5000
