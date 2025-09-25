@@ -220,7 +220,7 @@ cmd({
 ┃ 📅 *Updated On:* ${app.updated}
 ┃ 👨‍💻 *Developer:* ${app.developer.name}
 ╰━━━━━━━━━━━━━━━┈⊷
-🔗 *Powered By DARKZONE-AI*`;
+🔗 *Powered By 𝚳𝐒𝚵𝐋𝚫-𝐂𝚮𝐔𝚰-𝚾𝚳𝐃*`;
 
     await conn.sendMessage(from, { react: { text: "⬆️", key: m.key } });
 
@@ -271,7 +271,7 @@ cmd({
         document: { url: downloadUrl },
         mimetype: response.data.result.mimetype,
         fileName: response.data.result.fileName,
-        caption: "*𝐸𝑅𝐹𝒜𝒩 𝒜𝐻𝑀𝒜𝒟 💔*"
+        caption: "*𝚳𝐒𝚵𝐋𝚫𝐂𝚮𝐔𝚰01 🐯*"
       }, { quoted: m });
 
       await conn.sendMessage(from, { react: { text: "✅", key: m.key } });
