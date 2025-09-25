@@ -1,7 +1,7 @@
 {
-  "name": "OVL-MD-V2",
+  "name": "MSELA-CHUI-XMD",
   "version": "2.0.4",
-  "description": "Bot Whatsapp multi-appareil developpé par Ainz",
+  "description": "Bot Whatsapp multi-appareil developpé par mselachui01",
   "main": "Ovl.js",
   "type": "commonjs",
   "scripts": {
@@ -9,8 +9,8 @@
     "stop": "pm2 stop all",
     "Ovl": "pm2 start Ovl.js --attach --name ovl"
   },
-  "keywords": ["Ainz", "OVL-MD-V2", "Whatsapp", "Baileys", "Muti-device"],
-  "author": "Ainz-devs",
+  "keywords": ["Mselachui01", "MSELA-CHUI-XMD", "Whatsapp", "Baileys", "Muti-device"],
+  "author": "Mselachui01-devs",
   "license": "MIT",
   "dependencies": {
     "@vitalets/google-translate-api": "^9.2.1",
