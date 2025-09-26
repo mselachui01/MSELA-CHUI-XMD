@@ -286,7 +286,7 @@ cmd({
             forwardingScore: 999,
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
-                newsletterJid: '120363416743041101@newsletter',
+                newsletterJid: '120363321705798318@newsletter',
                 newsletterName: config.OWNER_NAME,
                 serverMessageId: 143
             }
