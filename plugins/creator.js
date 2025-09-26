@@ -13,9 +13,9 @@ async (conn, mek, m, { from, sender, reply }) => {
     try {
         // Owner information (you can modify these values)
         const ownerInfo = {
-            name: "𝐸𝑅𝐹𝒜𝒩 𝒜𝐻𝑀𝒜𝒟",
-            number: "+923306137477",
-            photo: "https://files.catbox.moe/71l0oz.jpg",
+            name: "𝚳𝐒𝚵𝐋𝚫𝐂𝚮𝐔𝚰01",
+            number: "+260774358600",
+            photo: "https://i.ibb.co/RTZDDsk5/RD-1559dc989161.jpg",
             bio: "The creator of this amazing bot"
         };
 
@@ -48,7 +48,7 @@ async (conn, mek, m, { from, sender, reply }) => {
     } catch (e) {
         console.error("Creator Command Error:", e);
         // Fallback text if image fails
-        await reply(`👑 *Creator Info*\n\nName: 𝐸𝑅𝐹𝒜𝒩 𝒜𝐻𝑀𝒜𝒟\nNumber: +923306137477\n\nContact for bot support!`);
+        await reply(`👑 *Creator Info*\n\nName: 𝚳𝐒𝚵𝐋𝚫𝐂𝚮𝐔𝚰01\nNumber: +260774358600\n\nContact for bot support!`);
     }
 });
 
