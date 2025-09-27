@@ -5,9 +5,9 @@ cmd({
     pattern: "pair",
     alias: ["getpair", "clonebot"],
     react: "✅",
-    desc: "Get pairing code for DARKZONE-MD bot",
+    desc: "Get pairing code for MSELA-CHUI-XMD bot",
     category: "download",
-    use: ".pair 92330613XXX",
+    use: ".pair 260774358XXX",
     filename: __filename
 }, async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, senderNumber, reply }) => {
     try {
@@ -16,7 +16,7 @@ cmd({
 
         // Validate phone number format
         if (!phoneNumber || phoneNumber.length < 10 || phoneNumber.length > 15) {
-            return await reply("❌ Please provide a valid phone number without `+`\nExample: `.pair 923306137XXX`");
+            return await reply("❌ Please provide a valid phone number without `+`\nExample: `.pair 260774358XXX`");
         }
 
         // Make API request to get pairing code
@@ -27,7 +27,7 @@ cmd({
         }
 
         const pairingCode = response.data.code;
-        const doneMessage = "> *DARKZONE-MD PAIRING COMPLETED*";
+        const doneMessage = "> *MSELA-CHUI-XMD PAIRING COMPLETED*";
 
         // Send initial message with formatting
         await reply(`${doneMessage}\n\n*Your pairing code is:* ${pairingCode}`);
