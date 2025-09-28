@@ -12,7 +12,7 @@ cmd({
     const response = await axios.get("https://api.quotable.io/random");
     const { content, author } = response.data;
 
-    const message = `💬 *"${content}"*\n- ${author}\n\n> *QUOTES BY DARKZONE-MD*`;
+    const message = `💬 *"${content}"*\n- ${author}\n\n> *QUOTES BY 𝚳𝐒𝚵𝐋𝚫-𝐂𝚮𝐔𝚰-𝚾𝚳𝐃*`;
     reply(message);
   } catch (error) {
     console.error("Error fetching quote:", error);
