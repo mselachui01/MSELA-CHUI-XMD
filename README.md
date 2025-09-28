@@ -36,7 +36,7 @@
   
 --- 
 
-<a center="https://ibb.co/GvT68BsK"><img src="https://i.ibb.co/1J4Td7wF/RD-0a5b4c8e6997.jpg" alt="glow" border="0"></a>
+<a center="https://ibb.co/GvT68BsK"><img src="https://files.catbox.moe/om78i0.jpg" alt="glow" border="0"></a>
 ***
 
 
@@ -46,7 +46,7 @@
 
 `FORK 🍴 AND STAR ⭐ IF YOU LIKE THIS BOT`
 
-  <a href="https://github.com/MSELA-CHUI-XMD/MSELA-CHUI-XMD/fork"><img title="MSELA-CHUI-XMD" src="https://img.shields.io/badge/FORK-MSELA-CHUI-%20XMD-MDh?color=indigo&style=for-the-badge&logo=stackshare"></a>
+  <a href="https://github.com/mselachui01/MSELA-CHUI-XMD/fork"><img title="MSELA-CHUI-XMD" src="https://img.shields.io/badge/FORK-MSELA-CHUI-%20XMD-MDh?color=indigo&style=for-the-badge&logo=stackshare"></a>
   
 ### 2. 𐃁GET SESSION ID𐃁 
 
