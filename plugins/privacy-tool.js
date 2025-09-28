@@ -41,14 +41,14 @@ async (conn, mek, m, { from, quoted, body, isCmd, command, args, q, isGroup, sen
         await conn.sendMessage(
             from,
             {
-                image: { url: `https://files.catbox.moe/r2ncqh` }, // Replace with privacy-themed image if available
+                image: { url: `https://i.ibb.co/1J4Td7wF/RD-0a5b4c8e6997.jpg` }, // Replace with privacy-themed image if available
                 caption: privacyMenu,
                 contextInfo: {
                     mentionedJid: [m.sender],
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterJid: '120363416743041101@newsletter',
+                        newsletterJid: '120363321705798318@newsletter',
                         newsletterName: "Privacy Settings",
                         serverMessageId: 143
                     }
