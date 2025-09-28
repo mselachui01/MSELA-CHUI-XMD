@@ -46,7 +46,7 @@
 
 `FORK 🍴 AND STAR ⭐ IF YOU LIKE THIS BOT`
 
-   <a href="https://github.com/DARKZONE-MD/DARKZONE-MD/fork"><img title="DARKZONE-MD" src="https://img.shields.io/badge/FORK-DARKZONE%20MD-MDh?color=indigo&style=for-the-badge&logo=stackshare"></a> 
+   <a href="https://github.com/MSELACHUI-MD/MSELACHUI-MD/fork"><img title="MSELACHUI-MD" src="https://img.shields.io/badge/FORK-MSELACHUI%20MD-MDh?color=indigo&style=for-the-badge&logo=stackshare"></a> 
   
 ### 2. 𐃁GET SESSION ID𐃁 
 
