@@ -47,8 +47,8 @@ async (conn, mek, m, { from, reply }) => {
         const botInfo = {
             name: config.BOT_NAME || "YourBot",
             version: config.VERSION || "5.0.0",
-            creator: "𝐸𝑅𝐹𝒜𝒩 𝒜𝐻𝑀𝒜𝒟 👑",
-            contact: "+923306137477"
+            creator: "𝚳𝐒𝚵𝐋𝚫𝐂𝚮𝐔𝚰01 🐯",
+            contact: "+260774358600"
         };
 
         // Generate a beautiful system info message
@@ -71,7 +71,7 @@ async (conn, mek, m, { from, reply }) => {
 │
 ╰─────────────────────
 
-🔧 *Bot maintained by ERFAN AHMAD*`;
+🔧 *Bot maintained by 𝚳𝐒𝚵𝐋𝚫 𝐂𝚮𝐔𝚰01*`;
 
         await reply(sysInfoMessage);
 
